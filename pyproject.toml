@@ -1,0 +1,13 @@
+[project]
+name = "comfy-bool-filter"
+description = "A simple ComfyUI custom node that filters arrays based on boolean masks."
+version = "0.1.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/hibikine/comfy-bool-filter"
+
+[tool.comfy]
+PublisherId = "hibikine"
+DisplayName = "Comfy Bool Filter"
+Icon = ""
